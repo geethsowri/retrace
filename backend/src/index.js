@@ -7,7 +7,8 @@ const cookieParser = require("cookie-parser");
 const cors = require("cors");
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://retrace-journal.vercel.app", // ← new frontend
+  "https://retrace-journal.vercel.app",
+  "https://retrace.sowri.me",
 ];
 
 app.use(
